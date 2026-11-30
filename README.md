@@ -1,2 +1,3 @@
 # my-portfolio
-This Is My Second Git Repository
+This is my first app design 
+
